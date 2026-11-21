@@ -1,34 +1,5 @@
 # AI instructions for CNA Exam Prep - Utah
 
-## Start here: plan the book with the author
-
-This book is brand new. Before doing anything else, interview the author, then make a first pass at the book by creating its chapter files. Remove this section once that's done.
-
-### 1. Interview the author
-
-Ask these questions in conversation, one or two at a time, and follow up where an answer is vague. Don't guess at an answer the author hasn't given.
-
-1. **Title.** Is the title above the one they want, or a working title? Is there a subtitle?
-2. **Description.** What will the book cover? Who is it for, and what should a reader be able to do after reading it?
-3. **Chapters.** About how many chapters should it have? Do they already have a list of topics or an outline (if it's in a file, ask where)?
-4. **Class.** Will the book support a particular class? If so, which one, at what level, and how many weeks does the class run? Should the chapters map to the weeks (for example, one chapter a week, or some weeks with two)?
-5. **AI.** How should AI be used in the book? For example, as a topic the book teaches, as a recurring sidebar, as exercises where readers work with an AI tool, or not at all. Are there rules for how readers should and shouldn't use AI?
-
-Before moving on, read the answers back to the author as a short summary and ask them to confirm or correct it.
-
-### 2. Make the first pass: one file per chapter
-
-Build the book's chapter files from the interview, without writing the chapters themselves yet.
-
-- Create one file per chapter in `chapters/`, named with a two-digit number and a short slug (`01-introduction.md`, `02-market-structure.md`, ...), and delete the placeholder chapter the book started with.
-- In each file, write a summary of what that chapter will cover: its main topics in the order they'll appear, three to five draft learning objectives, where AI comes into the chapter (following the author's answer), and, if the book supports a class, which week it belongs to. Use `##` headings only for the planned sections, never a `#` heading.
-- List every chapter in `config.json` under `versions.default.chapters`, in order, each with an `id` (the file's slug, such as `"introduction"`), a `title` and a `filename` (`"1.html"`, `"2.html"`, ...). Add the `versions` key if it isn't there, and remove the placeholder chapter's entry if there is one.
-- Show the author the list of chapters and ask what to change before writing any chapter in full.
-
-### 3. Record the answers here
-
-Fill in "About this book" below from the interview, including the class and its length if there is one. Add a "How to treat AI in the book" section with the author's answer to question 5. Then delete this "Start here" section.
-
 This file is for AI assistants working on this book only. The platform's general rules for writing chapters are in `tools/system-files/authoring-chapters.md` in the monorepo (also published at https://availabooks-system.pages.dev/authoring-chapters.md), and they apply here too. Where this file and that one disagree, this file wins for this book.
 
 This file and `CLAUDE.md` are not published. The build reads only `chapters/`, `assessments/` and `images/`.
@@ -39,8 +10,22 @@ If the `availabooks` command is installed (`tools/author/cli` in the monorepo), 
 
 ## About this book
 
-<!-- Who the book is for, what it covers, and its tone. -->
+*CNA Exam Prep - Utah* (no subtitle) prepares new learners to pass the **knowledge part** of the Utah Certified Nurse Assistant exam. It does not cover the hands-on skills test, so it describes procedures only as far as the knowledge test asks about them (principles, safety, what to observe and report), not as step-by-step skills checklists.
+
+The author teaches it in a 14-week semester course. There are no midterm weeks: chapter N is week N. Chapters 1–13 are the teaching chapters, and chapter 14 is a final review and test-day chapter.
+
+Readers are new learners, many in high school or starting a career: plain language, short sentences, about a 9th–10th grade reading level, addressed as "you", with every medical term defined the first time.
+
+## How to treat AI in the book
+
+Every chapter ends with one whole-chapter RECAP (`::: {.recap #<chapter-id>-recap}` with no `scope`), placed after the last teaching section, and the chapter's front matter imports `recap`. The chapter 14 RECAP works as a final spoken practice exam. AI is not otherwise a topic, sidebar, or exercise in the book. When a chapter is written in full, rewrite its RECAP `focus` from the finished chapter text, but never change the block's id.
 
 ## Conventions
 
-<!-- Rules for this book: terminology, chapter structure, recurring examples, files to treat as reference, and things never to do. -->
+- **Terms.** The worker is a "nurse assistant" or "CNA". The person cared for is a "resident" by default (long-term care); hospitals say "patient" and home care says "client". Use person-first language ("a resident with dementia").
+- **Chapter structure.** Front matter importing `recap`; a Learning Objectives box; a short opening; the teaching `##` sections; the RECAP; then `## Practice Questions` (10 knowledge-test-style multiple-choice questions, A–D, one best answer, scenario-based where possible) followed by `### Answers` with a short explanation for each. Chapter 14 has 25 questions spanning the whole book.
+- **Boxes.** Key terms in `.term` boxes; safety warnings in `.caution`; `.tip` boxes starting with "**Exam tip:**" for how the knowledge test tends to ask about a topic.
+- **Scope of practice.** Nurse assistants observe and report; they don't diagnose, give medications, or act outside the care plan. Where practice varies, say "follow your facility's policy and the care plan". The safest, most resident-centered answer, often "report to the nurse", is the book's recurring theme.
+- **Utah facts.** State a Utah-specific rule or number (from the Utah Nursing Assistant Registry, UNAR) only when it's checked against a current official source and footnoted; otherwise point readers to UNAR's current candidate handbook.
+- **Examples.** Short scenarios with fictional residents ("Mrs. Alvarez"). No real people.
+- **Sources.** Footnotes only for sources actually checked. No images yet.

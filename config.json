@@ -10,9 +10,74 @@
     "default": {
       "chapters": [
         {
-          "id": "coming-soon",
-          "title": "Coming Soon",
+          "id": "role-of-the-nurse-assistant",
+          "title": "The Role of the Nurse Assistant",
           "filename": "1.html"
+        },
+        {
+          "id": "rights-ethics-and-law",
+          "title": "Residents’ Rights, Ethics, and the Law",
+          "filename": "2.html"
+        },
+        {
+          "id": "communication",
+          "title": "Communication, Observation, and Reporting",
+          "filename": "3.html"
+        },
+        {
+          "id": "infection-prevention",
+          "title": "Infection Prevention and Control",
+          "filename": "4.html"
+        },
+        {
+          "id": "safety-and-emergencies",
+          "title": "Safety and Emergency Care",
+          "filename": "5.html"
+        },
+        {
+          "id": "body-systems",
+          "title": "Body Systems and Common Diseases",
+          "filename": "6.html"
+        },
+        {
+          "id": "aging-and-psychosocial-needs",
+          "title": "Aging and Psychosocial Needs",
+          "filename": "7.html"
+        },
+        {
+          "id": "personal-care-and-hygiene",
+          "title": "Personal Care and Skin Care",
+          "filename": "8.html"
+        },
+        {
+          "id": "mobility-and-restorative-care",
+          "title": "Mobility and Restorative Care",
+          "filename": "9.html"
+        },
+        {
+          "id": "nutrition-and-elimination",
+          "title": "Nutrition, Fluids, and Elimination",
+          "filename": "10.html"
+        },
+        {
+          "id": "vital-signs-and-measurements",
+          "title": "Vital Signs and Measurements",
+          "filename": "11.html"
+        },
+        {
+          "id": "dementia-and-mental-health",
+          "title": "Dementia and Mental Health",
+          "filename": "12.html"
+        },
+        {
+          "id": "comfort-and-end-of-life-care",
+          "title": "Comfort and End-of-Life Care",
+          "filename": "13.html"
+        },
+        {
+          "id": "exam-review",
+          "title": "Exam Review and Test Day",
+          "filename": "14.html"
         }
       ]
     }
